@@ -1,0 +1,6 @@
+# Build intermediates
+build/
+
+# Local signing key and signature files
+jetcity.keystore
+*.idsig

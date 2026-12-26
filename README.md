@@ -27,7 +27,7 @@ Requirements:
   (`ANDROID_HOME` or `ANDROID_SDK_ROOT`)
 
 ```bash
-./build-apk.sh
+bash build-apk.sh
 ```
 
 The script compiles the resources and Java, converts the bytecode to DEX, aligns
